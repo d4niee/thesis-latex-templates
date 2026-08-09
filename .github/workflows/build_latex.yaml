@@ -1,0 +1,29 @@
+name: Build LaTeX template
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: dani251/tex-pdf-builder:latest
+      options: --entrypoint ""
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build PDF
+        shell: bash
+        run: |
+          chmod +x ./build-latex.sh
+          ./build-latex.sh \
+            -w "$PWD" \
+            -s main.tex \
+            -o thesis-template.pdf \
+            -r latexmk-xelatex
+      - name: Upload PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesis-template
+          path: thesis-template.pdf
+          if-no-files-found: error

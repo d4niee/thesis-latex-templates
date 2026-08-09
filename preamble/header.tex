@@ -1,0 +1,34 @@
+\usepackage[ngerman]{babel}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+%\setmainfont[Path=fonts/times/,UprightFont=TIMES.TTF,ItalicFont=TIMESI.TTF,BoldFont=TIMESBD.TTF,BoldItalicFont=TIMESBI.TTF]{Times New Roman}
+\usepackage{unicode-math}
+\setmathfont[Path=fonts/xits-master/,BoldFont=XITSMath-Bold.otf]{XITSMath-Regular.otf}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{csquotes}
+\usepackage{listings}
+\usepackage[automark,headsepline]{scrlayer-scrpage}
+\usepackage[backend=biber,style=authoryear,sorting=nyt]{biblatex}
+\addbibresource{references.bib}
+\usepackage[acronym,nomain,nonumberlist,toc]{glossaries}
+\makenoidxglossaries
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{images/}}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+\addtokomafont{disposition}{\rmfamily}
+\lstset{basicstyle=\ttfamily\small,frame=single,breaklines=true,numbers=left,numberstyle=\tiny,captionpos=b}
+\clearpairofpagestyles
+\ihead{\headmark}
+\cfoot*{\pagemark}
+\pagestyle{scrheadings}
+\newcommand{\placeholderfigure}[2][0.78\textwidth]{%
+  \fbox{\parbox[c][0.25\textheight][c]{#1}{\centering\Large Abbildungsplatzhalter\\[1ex]\normalsize #2}}%
+}

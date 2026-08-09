@@ -1,0 +1,32 @@
+# LaTeX-Hilfsdateien
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.ist
+*.lof
+*.log
+*.lol
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.upa
+*.upb
+*.xdv
+
+# Erzeugtes Standarddokument
+thesis-template.pdf
+main.pdf
+
+# Editor-/Betriebssystemdateien
+.DS_Store
+.idea/
+.vscode/
+~$*
